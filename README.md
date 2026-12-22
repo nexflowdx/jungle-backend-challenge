@@ -1,3 +1,9 @@
+# Minha solução
+
+A implementação está resumida em [SOLUTION.md](SOLUTION.md), com decisões em [ARCHITECTURE.md](ARCHITECTURE.md), operação em [RUNBOOK.md](RUNBOOK.md) e revisão final em [FINAL_REVIEW.md](FINAL_REVIEW.md). Abaixo, o enunciado original do desafio.
+
+---
+
 # Technical Challenge — Distributed Wagering Processor
 
 ## Bem-vindo à Jungle Gaming 🦧
